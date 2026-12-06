@@ -29,9 +29,9 @@ Publier un kit de cadrage d'un projet d'IA générative, avec un exemple rempli 
 
 ### Lot A : cadrage
 
-- [ ] Cadrage validé : cahier des charges, architecture technique et plan.
-- [ ] Specs 001, 002, 003, 004, 006 et 007 validées.
-- [ ] ADR 001, 002 et 003 acceptés.
+- [x] Cadrage validé : cahier des charges, architecture technique et plan.
+- [x] Specs 001, 002, 003, 004, 006 et 007 validées.
+- [x] ADR 001, 002 et 003 acceptés.
 
 ### Lot B : socle
 
@@ -68,7 +68,7 @@ Publier un kit de cadrage d'un projet d'IA générative, avec un exemple rempli 
 - [ ] **[Humain]** Secret `EXCLUDED_NAMES` (un nom par ligne).
 - [ ] **[Humain]** Ruleset sur `main` : PR obligatoire, suppression et force-push interdits, vérifications requises « Tests des garde-fous », « Détection de secrets », « Journal », puis celles de `kit.yml` une fois la spec 001 mergée.
 - [ ] **[Humain]** Label `agent-corrigé`.
-- [ ] **[Humain]** Trancher la question ouverte « Droits d'accès dans l'exemple » du cahier des charges, avant le lot D.
+- [x] **[Humain]** Trancher la question ouverte « Droits d'accès dans l'exemple » du cahier des charges, avant le lot D.
 - [ ] **[Humain]** Relire le README final (spec 007).
 - [ ] **[Humain]** Mettre à jour les documents du dossier de travail local (ligne du dépôt, fiche d'état) : proposés par l'agent après le lot G.
 
@@ -84,4 +84,4 @@ Publier un kit de cadrage d'un projet d'IA générative, avec un exemple rempli 
 | --- | --- | --- | --- |
 | 2026-12-06 | Specs du MVP rédigées toutes au cadrage, au lieu d'une spec juste avant son lot (spec 008 du template, principe 4) | Échéance courte : une seule validation groupée | Yanis |
 | 2026-12-06 | Spec 005 reportée après le MVP | Hors MVP ; une spec de moins à valider avant l'échéance | Yanis |
-| 2026-12-06 | **Proposé** : chaque lot de modèles livre aussi leur exemple rempli (002 : 01 et 02 ; 003 : 05 et 06 ; 004 : 07) ; la spec 006 ne porte plus que la présentation et la cohérence de l'exemple. Ordre naturel 002 → 003 → 004, au lieu de 003 → 002 → 004 | Un modèle se valide en le remplissant ; la CI exige la paire modèle / exemple et reste verte à chaque merge ; les exemples 05 et 06 s'appuient sur la décision de l'exemple 02 | à valider par Yanis |
+| 2026-12-06 | Chaque lot de modèles livre aussi leur exemple rempli (002 : 01 et 02 ; 003 : 05 et 06 ; 004 : 07) ; la spec 006 ne porte plus que la présentation et la cohérence de l'exemple. Ordre naturel 002 → 003 → 004, au lieu de 003 → 002 → 004 | Un modèle se valide en le remplissant ; la CI exige la paire modèle / exemple et reste verte à chaque merge ; les exemples 05 et 06 s'appuient sur la décision de l'exemple 02 | Yanis |

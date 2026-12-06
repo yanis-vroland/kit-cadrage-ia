@@ -1,6 +1,6 @@
 # ADR-001 : Documentation en Markdown, sans outil
 
-Statut : proposé
+Statut : accepté
 Date : 2026-12-06
 
 Contexte : le kit est ma boîte à outils de cadrage : des modèles que je copie et remplis sur chaque projet d'IA générative, et un exemple rempli qui me sert de référence. Je la partage pour que d'autres consultants ou PO puissent s'en servir. Contraintes :
