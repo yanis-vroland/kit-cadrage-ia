@@ -4,7 +4,7 @@ Ordre des travaux du projet, de la première à la dernière PR. Il est rempli p
 
 ## Objectif
 
-À ADAPTER : une phrase. Le détail est dans [« Objectif et périmètre »](cahier-des-charges-fonctionnel.md#objectif-et-périmètre) du cahier des charges.
+Publier un kit de cadrage d'un projet d'IA générative, avec un exemple rempli sur FieldOps. Le détail est dans [« Objectif et périmètre »](cahier-des-charges-fonctionnel.md#objectif-et-périmètre) du cahier des charges.
 
 ## Règles de mise à jour
 
@@ -16,37 +16,72 @@ Ordre des travaux du projet, de la première à la dernière PR. Il est rempli p
 
 | Lot | Contenu | Dépend de | Branche prévue |
 | --- | --- | --- | --- |
-| A | Cadrage : cahier des charges, architecture technique, plan | — | `docs/cadrage` |
-| À ADAPTER | | | |
+| A | Cadrage : cahier des charges, architecture technique, plan ; specs du MVP et ADR 001 à 003 au statut proposé | — | `docs/cadrage` |
+| B | [Socle](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 001) | A | `feat/001-socle` |
+| C | [Décider](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 002) | B | `feat/002-decider` |
+| D | [Spécifier](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 003) | C | `feat/003-specifier` |
+| E | [Risques](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 004) | C | `feat/004-risques` |
+| F | [Exemple fil rouge](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 006) | C, D, E | `feat/006-exemple` |
+| G | [README final](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 007) | F | `feat/007-readme` |
+| H | [Compléter](cahier-des-charges-fonctionnel.md#fonctionnalités) (spec 005, à rédiger) | G | `feat/005-completer` |
 
 ## Tâches
-
-Une case par tâche, dans l'ordre d'exécution. Un lot de fonctionnalité a une seule case, avec un lien vers sa ligne du cahier des charges.
 
 ### Lot A : cadrage
 
 - [ ] Cadrage validé : cahier des charges, architecture technique et plan.
+- [ ] Specs 001, 002, 003, 004, 006 et 007 validées.
+- [ ] ADR 001, 002 et 003 acceptés.
 
-### À ADAPTER
+### Lot B : socle
 
-- [ ] À ADAPTER
+- [ ] [Socle](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 001).
+
+### Lot C : décider
+
+- [ ] [Décider](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 002).
+
+### Lot D : spécifier
+
+- [ ] [Spécifier](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 003).
+
+### Lot E : risques
+
+- [ ] [Risques](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 004).
+
+### Lot F : exemple fil rouge
+
+- [ ] [Exemple fil rouge](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 006).
+
+### Lot G : README final
+
+- [ ] [README final](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 007).
+
+### Lot H : compléter
+
+- [ ] Spec 005 rédigée et validée.
+- [ ] [Compléter](cahier-des-charges-fonctionnel.md#fonctionnalités) livré (spec 005).
 
 ## Tâches de l'humain
 
-Validations, tests sur appareil, accès, publication. L'agent vérifie qu'elles sont faites ; il ne coche que ce que l'humain a confirmé.
-
-- [ ] **[Humain]** À ADAPTER
+- [ ] **[Humain]** Secret `CLAUDE_CODE_OAUTH_TOKEN` (revue IA) et application GitHub Claude (`/install-github-app`, sans ses workflows de revue).
+- [ ] **[Humain]** Secret `EXCLUDED_NAMES` (un nom par ligne).
+- [ ] **[Humain]** Ruleset sur `main` : PR obligatoire, suppression et force-push interdits, vérifications requises « Tests des garde-fous », « Détection de secrets », « Journal », puis celles de `kit.yml` une fois la spec 001 mergée.
+- [ ] **[Humain]** Label `agent-corrigé`.
+- [ ] **[Humain]** Trancher la question ouverte « Droits d'accès dans l'exemple » du cahier des charges, avant le lot D.
+- [ ] **[Humain]** Relire le README final (spec 007).
+- [ ] **[Humain]** Mettre à jour les documents du dossier de travail local (ligne du dépôt, fiche d'état) : proposés par l'agent après le lot G.
 
 ## Jalons
 
-Facultatif : dates et points de décision donnés par l'humain. Sinon : « Sans objet ».
-
 | Date | Jalon ou décision |
 | --- | --- |
-| | |
+| 2026-12-09 | MVP (lots A à G) mergé sur `main` |
 
 ## Écarts au plan
 
 | Date | Écart | Raison | Décidé par |
 | --- | --- | --- | --- |
-| | | | |
+| 2026-12-06 | Specs du MVP rédigées toutes au cadrage, au lieu d'une spec juste avant son lot (spec 008 du template, principe 4) | Échéance courte : une seule validation groupée | Yanis |
+| 2026-12-06 | Spec 005 reportée après le MVP | Hors MVP ; une spec de moins à valider avant l'échéance | Yanis |
+| 2026-12-06 | **Proposé** : chaque lot de modèles livre aussi leur exemple rempli (002 : 01 et 02 ; 003 : 05 et 06 ; 004 : 07) ; la spec 006 ne porte plus que la présentation et la cohérence de l'exemple. Ordre naturel 002 → 003 → 004, au lieu de 003 → 002 → 004 | Un modèle se valide en le remplissant ; la CI exige la paire modèle / exemple et reste verte à chaque merge ; les exemples 05 et 06 s'appuient sur la décision de l'exemple 02 | à valider par Yanis |
