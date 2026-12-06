@@ -1,6 +1,6 @@
 # Spec 003 : spécifier (user stories IA, plan d'évaluation)
 
-Statut : brouillon
+Statut : validée
 Date : 2026-12-06
 Design : sans objet (Markdown rendu par GitHub)
 
@@ -8,7 +8,7 @@ Design : sans objet (Markdown rendu par GitHub)
 
 En tant que PO d'une fonctionnalité d'IA générative, je veux un modèle de user story IA et un plan d'évaluation, afin d'écrire des critères d'acceptance mesurables pour un comportement non déterministe, et de savoir avant de livrer si la fonctionnalité est assez bonne.
 
-C'est le cœur du kit. Ce lot livre aussi les fichiers 05 et 06 de l'exemple FieldOps (écart au plan proposé le 2026-12-06).
+C'est le cœur du kit. Ce lot livre aussi les fichiers 05 et 06 de l'exemple FieldOps (écart au plan accepté par Yanis le 2026-12-06).
 
 ## Contenu
 
@@ -45,7 +45,7 @@ C'est le cœur du kit. Ce lot livre aussi les fichiers 05 et 06 de l'exemple Fie
 
 - 05 : les user stories de l'assistant documentaire FieldOps (technicien qui interroge la notice d'une machine) ; critères sur jeu d'évaluation et critères déterministes (refus sans source, citation de la notice et de la page, filtre sur le code de machine).
 - 06 : un extrait du jeu d'évaluation (quelques lignes par catégorie, fictives, au format du modèle), les métriques retenues, les seuils par phase marqués « exemple, à valider avec le métier ».
-- La catégorie « droits d'accès » suit la réponse de Yanis à la question ouverte du cahier des charges.
+- La catégorie « droits d'accès » applique l'hypothèse de l'exemple : un technicien ne reçoit que la documentation des machines de son site (RM9). Elle contient au moins une question d'un technicien sur une machine d'un autre site, dont la réponse attendue est un refus qui ne divulgue rien du document.
 - Renvoi vers la phase 3 de FieldOps (`services/rag`) comme implémentation prévue, sans prétendre qu'elle existe.
 
 ## Critères d'acceptation
@@ -73,4 +73,4 @@ C'est le cœur du kit. Ce lot livre aussi les fichiers 05 et 06 de l'exemple Fie
 
 ## Questions ouvertes
 
-- Catégorie « droits d'accès » de l'exemple : dépend de la question ouverte du cahier des charges.
+- Aucune. Droits d'accès de l'exemple tranchés par Yanis le 2026-12-06 (RM9).

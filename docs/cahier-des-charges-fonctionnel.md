@@ -70,6 +70,7 @@ Sans objet : le kit n'a pas d'objet à cycle de vie.
 - RM6 : tout est fictif ou public. Aucun nom de client, d'employeur ou de projet réel ; aucune entreprise réelle citée (garde-fou : `scripts/verifier-noms-exclus.sh`).
 - RM7 : pratique avant théorie. Un modèle tient sur une ou deux pages, en questions précises et cases à remplir, sans paragraphe de définitions.
 - RM8 : l'IA responsable est écrite en mesures concrètes : humain dans la boucle sur toute action, traçabilité, évaluation avant production, minimisation des données, plus petit modèle suffisant, souveraineté quand elle est un enjeu.
+- RM9 : dans l'exemple, un technicien ne reçoit que la documentation des machines de son site ; le filtre s'applique à la recherche, pas seulement à l'affichage. C'est une hypothèse du cadrage, à valider avec le métier : elle s'écarte de la matrice des droits de FieldOps, où un technicien peut intervenir en renfort sur tous les sites, et le cas du renfort reste un point à trancher dans l'exemple (décision de Yanis, 2026-12-06 ; specs : [003](specs/003-specifier.md), [006](specs/006-exemple.md)).
 
 ## Parcours utilisateur
 
@@ -88,14 +89,14 @@ Statuts : à spécifier, spec brouillon, spec validée, livrée.
 
 | Phase | Fonctionnalité | Spec | Statut |
 | --- | --- | --- | --- |
-| MVP | Socle : structure, licence, README squelette, CI, `verifier-kit` | [001](specs/001-socle.md) | spec brouillon |
-| MVP | Décider : modèles 00, 01, 02, avec l'exemple de 01 et 02 | [002](specs/002-decider.md) | spec brouillon |
-| MVP | Spécifier : modèles 05, 06, avec leur exemple | [003](specs/003-specifier.md) | spec brouillon |
-| MVP | Risques : modèle 07 avec son exemple, glossaire | [004](specs/004-risques.md) | spec brouillon |
-| MVP | Exemple fil rouge : présentation, cohérence avec FieldOps, décision RAG retracée | [006](specs/006-exemple.md) | spec brouillon |
-| MVP | README final : parcours, par où commencer, limites, contrôle de l'historique | [007](specs/007-readme.md) | spec brouillon |
+| MVP | Socle : structure, licence, README squelette, CI, `verifier-kit` | [001](specs/001-socle.md) | spec validée |
+| MVP | Décider : modèles 00, 01, 02, avec l'exemple de 01 et 02 | [002](specs/002-decider.md) | spec validée |
+| MVP | Spécifier : modèles 05, 06, avec leur exemple | [003](specs/003-specifier.md) | spec validée |
+| MVP | Risques : modèle 07 avec son exemple, glossaire | [004](specs/004-risques.md) | spec validée |
+| MVP | Exemple fil rouge : présentation, cohérence avec FieldOps, décision RAG retracée | [006](specs/006-exemple.md) | spec validée |
+| MVP | README final : parcours, par où commencer, limites, contrôle de l'historique | [007](specs/007-readme.md) | spec validée |
 | Après le MVP | Compléter : modèles 03, 04, 08, 09, 10, avec leur exemple | — | à spécifier |
 
 ## Questions ouvertes
 
-- **Droits d'accès dans l'exemple** (2026-12-06, Yanis) : dans FieldOps, un technicien consulte les machines de tous les sites (matrice des droits). Le dossier de démarrage demande un assistant « filtré par site et par machine » et une catégorie « droits d'accès » dans le jeu d'évaluation. Proposition : le filtre par site et par machine sert la pertinence, et l'exemple pose comme hypothèse fictive, à faire trancher par le métier, que certains documents sont réservés aux responsables (procédures internes, contrats fournisseurs). Ce serait une règle nouvelle, absente de FieldOps : à valider ou à remplacer.
+- Aucune.

@@ -1,6 +1,6 @@
 # ADR-002 : Exemple fil rouge : FieldOps
 
-Statut : proposé
+Statut : accepté
 Date : 2026-12-06
 
 Contexte : des modèles vides ne disent pas à quoi ressemble une réponse attendue, ni si la méthode tient sur un cas réel. Il faut un exemple entièrement rempli, qui sert de référence quand on remplit les modèles et qui éprouve chaque modèle. Contraintes :

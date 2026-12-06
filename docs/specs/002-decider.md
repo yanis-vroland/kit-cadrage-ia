@@ -1,6 +1,6 @@
 # Spec 002 : décider (mode d'emploi, fiche cas d'usage, faut-il de l'IA ?)
 
-Statut : brouillon
+Statut : validée
 Date : 2026-12-06
 Design : sans objet (Markdown rendu par GitHub)
 
@@ -8,7 +8,7 @@ Design : sans objet (Markdown rendu par GitHub)
 
 En tant que consultant ou PO au début d'un projet, je veux un mode d'emploi du kit, une fiche pour décrire le cas d'usage et une grille pour décider s'il faut de l'IA et laquelle, afin de ne pas lancer un projet d'IA générative là où une règle, un formulaire ou une automatisation suffit.
 
-Ce lot livre aussi les fichiers 01 et 02 de l'exemple FieldOps (écart au plan proposé le 2026-12-06 ; s'il est refusé, ils passent à la spec 006).
+Ce lot livre aussi les fichiers 01 et 02 de l'exemple FieldOps (écart au plan accepté par Yanis le 2026-12-06).
 
 ## Contenu
 

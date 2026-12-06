@@ -6,7 +6,7 @@ Il est mis à jour dans la PR qui change ce qu'il décrit : structure des fichie
 
 ## Vue d'ensemble
 
-Un dépôt de documentation en Markdown, lu directement sur GitHub, qui affiche le Markdown et les schémas Mermaid sans outil ([ADR-001](adr/001-documentation-markdown-sans-outil.md), proposé). Seuls les contrôles de CI sont du code.
+Un dépôt de documentation en Markdown, lu directement sur GitHub, qui affiche le Markdown et les schémas Mermaid sans outil ([ADR-001](adr/001-documentation-markdown-sans-outil.md)). Seuls les contrôles de CI sont du code.
 
 ```mermaid
 flowchart LR
@@ -23,7 +23,7 @@ Arborescence cible :
 kit-cadrage-ia/
 ├── README.md
 ├── CLAUDE.md
-├── LICENSE                      # CC BY 4.0 pour le contenu, MIT pour scripts/ (ADR-003, proposé)
+├── LICENSE                      # CC BY 4.0 pour le contenu, MIT pour scripts/ (ADR-003)
 ├── kit/                         # 00-mode-emploi.md à 10-synthese-decideur.md, glossaire.md
 ├── exemples/
 │   └── fieldops-assistant-documentation/
@@ -50,7 +50,7 @@ Pas de base de données. Le « modèle de données » est le format d'un fichier
 | Contrat | Producteur | Consommateurs | Format | Fichier |
 | --- | --- | --- | --- | --- |
 | Sections obligatoires et correspondance modèle / exemple | `kit/`, `exemples/` | `scripts/verifier-kit.sh`, la CI | Markdown, titres de niveau 2 | Ce document, « Modèle de données » ; [spec 001](specs/001-socle.md) |
-| Lien de l'exemple vers FieldOps | `exemples/` | Utilisateurs du kit | Liens vers le dépôt public `fieldops` | [ADR-002](adr/002-exemple-fil-rouge-fieldops.md), proposé |
+| Lien de l'exemple vers FieldOps | `exemples/` | Utilisateurs du kit | Liens vers le dépôt public `fieldops` | [ADR-002](adr/002-exemple-fil-rouge-fieldops.md) |
 
 ## Conventions d'API
 
@@ -74,6 +74,6 @@ Sans objet : le kit n'expose pas d'API. Conventions de rédaction : français, p
 
 | ADR | Titre | Statut |
 | --- | --- | --- |
-| [001](adr/001-documentation-markdown-sans-outil.md) | Documentation en Markdown, sans outil | proposé |
-| [002](adr/002-exemple-fil-rouge-fieldops.md) | Exemple fil rouge : FieldOps | proposé |
-| [003](adr/003-licence-cc-by-et-mit.md) | Licence : CC BY 4.0 pour le contenu, MIT pour les scripts | proposé |
+| [001](adr/001-documentation-markdown-sans-outil.md) | Documentation en Markdown, sans outil | accepté |
+| [002](adr/002-exemple-fil-rouge-fieldops.md) | Exemple fil rouge : FieldOps | accepté |
+| [003](adr/003-licence-cc-by-et-mit.md) | Licence : CC BY 4.0 pour le contenu, MIT pour les scripts | accepté |

@@ -1,6 +1,6 @@
 # Spec 001 : socle du dépôt
 
-Statut : brouillon
+Statut : validée
 Date : 2026-12-06
 Design : sans objet (dépôt de documentation, aucune interface)
 
@@ -11,7 +11,7 @@ En tant que mainteneur du kit, je veux un dépôt structuré, sous licence, avec
 ## Contenu
 
 - **Arborescence** : `kit/`, `exemples/fieldops-assistant-documentation/`, `scripts/`, `tests/`, avec un `.gitkeep` dans les dossiers encore vides ; voir [architecture technique](../architecture-technique.md#vue-densemble).
-- **Licence** : `LICENSE` selon l'[ADR-003](../adr/003-licence-cc-by-et-mit.md) (proposé) : CC BY 4.0 pour tout le dépôt sauf `scripts/` et `tests/`, sous MIT ; texte intégral des deux licences ou lien vers le texte officiel, et une phrase qui dit ce qui relève de chacune.
+- **Licence** : `LICENSE` selon l'[ADR-003](../adr/003-licence-cc-by-et-mit.md) : CC BY 4.0 pour tout le dépôt sauf `scripts/` et `tests/`, sous MIT ; texte intégral des deux licences ou lien vers le texte officiel, et une phrase qui dit ce qui relève de chacune.
 - **README squelette** : les sept sections du README cible (spec 007), dans l'ordre, chacune avec une ligne « à venir » sauf l'accroche et « Comment ce dépôt a été construit ».
 - **`CLAUDE.md`** : sections « À ADAPTER » remplies pour un dépôt de documentation (projet, commandes, architecture), et ce que valent ici le test-first et le test humain (voir « Méthode » ci-dessous).
 - **`.claude/quality.json`** : `lint` lance markdownlint sur le fichier modifié (et ignore les autres extensions) ; `test` lance `bash tests/verifier-kit.sh`.

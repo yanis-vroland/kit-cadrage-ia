@@ -1,6 +1,6 @@
 # Spec 004 : risques et IA responsable, glossaire
 
-Statut : brouillon
+Statut : validée
 Date : 2026-12-06
 Design : sans objet (Markdown rendu par GitHub)
 
@@ -8,7 +8,7 @@ Design : sans objet (Markdown rendu par GitHub)
 
 En tant que consultant qui cadre un projet d'IA générative, je veux une grille de risques reliée aux textes et référentiels officiels, et un glossaire court, afin de traiter la réglementation, la sécurité, la qualité, la frugalité et la souveraineté par des mesures concrètes, sans rien affirmer de mémoire.
 
-Ce lot livre aussi le fichier 07 de l'exemple FieldOps (écart au plan proposé le 2026-12-06).
+Ce lot livre aussi le fichier 07 de l'exemple FieldOps (écart au plan accepté par Yanis le 2026-12-06).
 
 ## Contenu
 
@@ -52,7 +52,7 @@ LLM, token, embedding, base vectorielle, RAG, recherche hybride, reranking, LLM-
 
 ### Exemple : `exemples/fieldops-assistant-documentation/07-risques-et-ia-responsable.md`
 
-La grille remplie pour l'assistant documentaire FieldOps : qualification AI Act argumentée sous forme de questions et réponses, avec « à faire confirmer par un juriste » ; injection indirecte via une notice piégée ; divulgation d'un document réservé (selon la réponse à la question ouverte) ; hallucination sur une valeur de sécurité (couple de serrage, procédure de consignation) avec refus sans source ; pas d'action en écriture, donc pas de confirmation requise, ce qui est dit explicitement.
+La grille remplie pour l'assistant documentaire FieldOps : qualification AI Act argumentée sous forme de questions et réponses, avec « à faire confirmer par un juriste » ; injection indirecte via une notice piégée ; divulgation de la documentation d'une machine d'un autre site (RM9), avec le filtre appliqué à la recherche et pas seulement à l'affichage ; hallucination sur une valeur de sécurité (couple de serrage, procédure de consignation) avec refus sans source ; pas d'action en écriture, donc pas de confirmation requise, ce qui est dit explicitement.
 
 ## Critères d'acceptation
 
@@ -80,4 +80,4 @@ La grille remplie pour l'assistant documentaire FieldOps : qualification AI Act 
 
 ## Questions ouvertes
 
-- Aucune, hors la question ouverte du cahier des charges sur les droits d'accès.
+- Aucune.

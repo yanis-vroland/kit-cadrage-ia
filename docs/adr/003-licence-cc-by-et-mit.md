@@ -1,6 +1,6 @@
 # ADR-003 : Licence : CC BY 4.0 pour le contenu, MIT pour les scripts
 
-Statut : proposé
+Statut : accepté
 Date : 2026-12-06
 
 Contexte : le standard des dépôts de l'auteur prévoit la licence MIT. Ce dépôt est d'abord un contenu documentaire (modèles, exemple), avec quelques scripts de contrôle. Objectifs : que le kit soit librement réutilisable, y compris en mission commerciale, et que l'auteur soit cité quand il l'est.
